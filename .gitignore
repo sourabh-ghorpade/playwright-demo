@@ -1,0 +1,25 @@
+# Screenshots
+*.png
+*.jpg
+*.jpeg
+
+# Node modules (if we add dependencies later)
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
